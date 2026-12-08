@@ -1,3 +1,3 @@
 ### Profile views
 
-![Profile views](https://count.getloli.com/get/@ABsUP?theme=rule34)
+![Profile views](https://count.getloli.com/get/@ABsUP?theme=rule3)
